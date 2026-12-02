@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the dry fruits available from Khazana-e-Baltistan. Contact us to confirm availability, price and delivery.">
+  <meta name="theme-color" content="#244b36">
+  <title>Khazana-e-Baltistan (خزانۂ بلتستان)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <nav class="navbar container" aria-label="Main navigation">
+    <a href="#home" class="logo"><span class="logo-icon">🌰</span><span>Khazana-e-<span class="logo-highlight">Baltistan</span><small class="urdu-brand">خزانۂ بلتستان</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li><li><a href="#products">Products</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#products" class="nav-button">Explore Products</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="eyebrow">A TASTE OF NATURAL GOODNESS</span>
+        <h1>Discover the goodness of <span>dry fruits.</span></h1>
+        <p>Explore the products currently available from Khazana-e-Baltistan. Choose what you like and contact us to confirm quantity, price and delivery.</p>
+        <div class="hero-buttons"><a href="#products" class="primary-button">Explore Products →</a><a href="#contact" class="secondary-button">Contact Us</a></div>
+        <div class="hero-features"><span>✓ Product availability confirmed</span><span>✓ Direct WhatsApp ordering</span><span>✓ Pay on delivery by arrangement</span></div>
+      </div>
+      <div class="hero-image">
+        <img src="images/mamra-almonds.svg" alt="Almond product illustration">
+        <div class="floating-card"><span>🌿</span><div><strong>Khazana-e-Baltistan</strong><small>Browse our available collection</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="products-section section-padding" id="products">
+    <div class="container">
+      <div class="section-heading"><span class="eyebrow">OUR COLLECTION</span><h2>Explore Our Products</h2><p>Product availability can change. Contact us to confirm your order and the final price.</p></div>
+      <div class="product-toolbar"><label class="search-box"><span>🔍</span><input type="search" id="searchInput" placeholder="Search products..." aria-label="Search products"></label><span class="product-count" id="productCount" aria-live="polite"></span></div>
+      <div class="category-filters" id="categoryFilters" aria-label="Filter by product category"></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="no-products" id="noProducts" hidden>No products found. Try another search or category.</p>
+    </div>
+  </section>
+
+  <section class="about-section section-padding" id="about">
+    <div class="container about-content">
+      <div class="about-icon">🌰</div>
+      <div class="about-text"><span class="eyebrow">ABOUT US</span><h2>Simple, direct and convenient</h2><p>Khazana-e-Baltistan presents a selection of dry fruits and nuts. Browse the catalogue and message us directly about the items you would like.</p><p>We will confirm current availability, quantity, final product price and delivery charges with you before you place the order.</p></div>
+    </div>
+  </section>
+
+  <section class="ordering-section section-padding">
+    <div class="container">
+      <div class="section-heading"><span class="eyebrow">EASY ORDERING</span><h2>How to Order</h2><p>A simple way to enquire about the products you want.</p></div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><div class="step-icon">🛍️</div><h3>Choose Products</h3><p>Browse the catalogue and select a product and quantity.</p></article>
+        <article class="step-card"><span class="step-number">02</span><div class="step-icon">💬</div><h3>Send an Enquiry</h3><p>Send your selection to us through WhatsApp.</p></article>
+        <article class="step-card"><span class="step-number">03</span><div class="step-icon">🤝</div><h3>Confirm the Price</h3><p>We confirm availability, final price and delivery charges before dispatch.</p></article>
+        <article class="step-card"><span class="step-number">04</span><div class="step-icon">🚚</div><h3>Arrange Delivery</h3><p>Agree on delivery details and payment method with us.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section section-padding" id="contact">
+    <div class="container contact-content">
+      <div><span class="eyebrow">GET IN TOUCH</span><h2>Interested in an item?</h2><p>Message us to check availability, ask questions and confirm the final price and delivery arrangements.</p></div>
+      <div class="contact-details">
+        <a href="#" id="contactWhatsapp" class="contact-button whatsapp-button">💬 Message on WhatsApp</a>
+        <a href="#" id="contactPhone" class="contact-button phone-button">📞 Call Us</a>
+        <p class="contact-location" id="businessLocation">📍 Rawalpindi, Pakistan</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-content">
+    <a href="#home" class="logo footer-logo">🌰 Khazana-e-Baltistan</a>
+    <p>خزانۂ بلتستان</p>
+    <p>Browse our collection and contact us to confirm your order.</p>
+    <p class="copyright">© <span id="currentYear"></span> Khazana-e-Baltistan. All rights reserved.</p>
+  </div>
+</footer>
+<a href="#" class="floating-whatsapp" id="floatingWhatsapp" aria-label="Message us on WhatsApp">💬</a>
+<script src="script.js"></script>
+</body>
+</html>
