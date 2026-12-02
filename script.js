@@ -5,12 +5,12 @@
 
 const BUSINESS = {
     name: "Khazana-e-Baltistan (خزانۂ بلتستان)",
-    whatsappNumber: "92165766204",
+    whatsappNumber: "923165766204",
     phoneNumber: "+923432937838",
     location: "Rawalpindi, Pakistan"
 };
 
-/* =========================================
+/* =========================================ss
    PRODUCT CATALOGUE
 ========================================= */
 
