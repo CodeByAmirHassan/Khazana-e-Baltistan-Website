@@ -1,105 +1,99 @@
-
-/* =========================================
-   KHAZANA-E-BALTISTAN - WEBSITE SETTINGS
-========================================= */
+/* ==========================================
+   KHAZANA-E-BALTISTAN — WEBSITE SETTINGS
+   Update business contact details here only.
+========================================== */
 
 const BUSINESS = {
-    name: "Khazana-e-Baltistan (خزانۂ بلتستان)",
-    whatsappNumber: "923165766204",
-    phoneNumber: "+923432937838",
-    location: "Rawalpindi, Pakistan"
+  name: "Khazana-e-Baltistan (خزانۂ بلتستان)",
+  whatsappNumber: "923165766204", // Country code + number, digits only
+  phoneNumber: "+923432937838",
+  location: "Rawalpindi, Pakistan"
 };
 
-/* =========================================ss
+/* ==========================================
    PRODUCT CATALOGUE
-========================================= */
+   Keep image paths matched to your images folder.
+   Set available: false when a product is not being offered.
+========================================== */
 
 const products = [
-    {
-        id: 1,
-        name: "American Almonds",
-        category: "Almonds",
-        image: "images/american-almonds.svg",
-        description: "American almonds. Ask us to confirm the current stock.",
-        available: true
-    },
-    {
-        id: 2,
-        name: "Afghani Almonds",
-        category: "Almonds",
-        image: "images/afghani-almonds.svg",
-        description: "Afghani almonds. Ask us to confirm the current stock.",
-        available: true
-    },
-    {
-        id: 3,
-        name: "Kagzi Almonds",
-        category: "Almonds",
-        image: "images/kagzi-almonds.svg",
-        description: "Thin-shell Kagzi almonds. Ask us to confirm the current stock.",
-        available: true
-    },
-    {
-        id: 4,
-        name: "Mamra Almonds",
-        category: "Almonds",
-        image: "images/mamra-almonds.svg",
-        description: "Mamra almonds. Ask us to confirm the current stock.",
-        available: true
-    },
-    {
-        id: 5,
-        name: "Walnuts in Shell",
-        category: "Walnuts",
-        image: "images/walnuts-in-shell.svg",
-        description: "Whole walnuts in their shells.",
-        available: true
-    },
-    {
-        id: 6,
-        name: "Walnut Kernels",
-        category: "Walnuts",
-        image: "images/walnut-kernels.svg",
-        description: "Walnut kernels without shells.",
-        available: true
-    },
-    {
-        id: 7,
-        name: "Sweet Apricot Kernels",
-        category: "Apricot Seeds",
-        image: "images/sweet-apricot-kernels.svg",
-        description: "Confirm suitability and food-safety information before sale or consumption.",
-        available: true
-    },
-    {
-        id: 8,
-        name: "Bitter Apricot Kernels",
-        category: "Apricot Seeds",
-        image: "images/bitter-apricot-kernels.svg",
-        description: "Not ordinary snack food. May contain cyanide-releasing compounds. Do not offer for consumption without appropriate food-safety and regulatory clearance.",
-        available: false
-    },
-    {
-        id: 9,
-        name: "Dried Apricots",
-        category: "Dry Fruits",
-        image: "images/dried-apricots.svg",
-        description: "Dried apricots. Ask us to confirm the current stock.",
-        available: true
-    },
-    {
-        id: 10,
-        name: "Raisins",
-        category: "Dry Fruits",
-        image: "images/raisins.svg",
-        description: "Raisins. Ask us to confirm the current stock.",
-        available: true
-    }
+  {
+    id: 1,
+    name: "American Almonds",
+    category: "Almonds",
+    image: "images/american-almonds.png",
+    description: "American almonds. Contact us to confirm the current stock and price.",
+    available: true
+  },
+  {
+    id: 2,
+    name: "Afghani Almonds",
+    category: "Almonds",
+    image: "images/afghani-almonds.png",
+    description: "Afghani almonds. Contact us to confirm the current stock and price.",
+    available: true
+  },
+  {
+    id: 3,
+    name: "Kagzi Almonds",
+    category: "Almonds",
+    image: "images/kagzi-almonds.png",
+    description: "Thin-shell Kagzi almonds. Contact us to confirm the current stock and price.",
+    available: true
+  },
+  {
+    id: 5,
+    name: "Walnuts in Shell",
+    category: "Walnuts",
+    image: "images/walnuts-in-shell.png",
+    description: "Whole walnuts in their shells. Contact us to confirm the current stock and price.",
+    available: true
+  },
+  {
+    id: 6,
+    name: "Dried Mulberries",
+    category: "Dry Fruits",
+    image: "images/Mulbery.jpg",
+    description: "Dried mulberries. Contact us to confirm the current stock and price.",
+    available: true
+  },
+  {
+    id: 7,
+    name: "Walnuts without Shell",
+    category: "Walnuts",
+    image: "images/walnuts.png",
+    description: "Walnut kernels without the shell. Contact us to confirm the current stock and price.",
+    available: true
+  },
+  {
+    id: 8,
+    name: "Natural Honey",
+    category: "Honey",
+    image: "images/honey.jpg",
+    description: "Honey available by enquiry. Contact us to confirm details and current stock.",
+    available: true
+  },
+  {
+    id: 9,
+    name: "Dried Apricots",
+    category: "Dry Fruits",
+    image: "images/dried-apricots.jpg",
+    description: "Dried apricots. Contact us to confirm the current stock and price.",
+    available: true
+  },
+  {
+    id: 10,
+    name: "Dried Cherries",
+    category: "Dry Fruits",
+    image: "images/Dry cherry.jpg",
+    description: "Dried cherries. Contact us to confirm the current stock and price.",
+    available: true
+  }
 ];
 
-/* =========================================
-   HTML ELEMENTS
-========================================= */
+/* ==========================================
+   ELEMENTS AND STATE
+========================================== */
 
 const productGrid = document.getElementById("productGrid");
 const searchInput = document.getElementById("searchInput");
@@ -109,315 +103,280 @@ const categoryFilters = document.getElementById("categoryFilters");
 
 let activeCategory = "All";
 
-/* =========================================
-   WHATSAPP FUNCTIONS
-========================================= */
+/* ==========================================
+   WHATSAPP HELPERS
+========================================== */
 
-function validWhatsAppNumber(number) {
-    return /^\d{10,15}$/.test(number);
+function isValidWhatsAppNumber(number) {
+  return /^\d{10,15}$/.test(number);
 }
 
 function openWhatsApp(message) {
-    if (!validWhatsAppNumber(BUSINESS.whatsappNumber)) {
-        alert("Please check the WhatsApp number in script.js. Use country code and digits only.");
-        return;
-    }
+  if (!isValidWhatsAppNumber(BUSINESS.whatsappNumber)) {
+    alert("Please check the WhatsApp number in the BUSINESS settings at the top of script.js.");
+    return;
+  }
 
-    const url = `https://wa.me/${BUSINESS.whatsappNumber}?text=${encodeURIComponent(message)}`;
-
-    window.open(url, "_blank", "noopener,noreferrer");
+  const url = `https://wa.me/${BUSINESS.whatsappNumber}?text=${encodeURIComponent(message)}`;
+  window.open(url, "_blank", "noopener,noreferrer");
 }
 
-/* =========================================
+/* ==========================================
    CATEGORY FILTERS
-========================================= */
+========================================== */
 
 function renderCategoryFilters() {
-    const categories = [
-        "All",
-        ...new Set(products.map(product => product.category))
-    ];
+  const categories = ["All", ...new Set(products.map(product => product.category))];
+  categoryFilters.replaceChildren();
 
-    categoryFilters.innerHTML = "";
+  categories.forEach(category => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = `filter-button${category === activeCategory ? " active" : ""}`;
+    button.textContent = category;
+    button.setAttribute("aria-pressed", String(category === activeCategory));
 
-    categories.forEach(category => {
-        const button = document.createElement("button");
-
-        button.type = "button";
-        button.className = `filter-button${category === activeCategory ? " active" : ""}`;
-        button.textContent = category;
-        button.setAttribute("aria-pressed", String(category === activeCategory));
-
-        button.addEventListener("click", () => {
-            activeCategory = category;
-
-            renderCategoryFilters();
-            filterAndDisplayProducts();
-        });
-
-        categoryFilters.appendChild(button);
+    button.addEventListener("click", () => {
+      activeCategory = category;
+      renderCategoryFilters();
+      filterAndDisplayProducts();
     });
+
+    categoryFilters.appendChild(button);
+  });
 }
 
-/* =========================================
-   DISPLAY PRODUCTS
-========================================= */
+/* ==========================================
+   PRODUCT CARDS
+========================================== */
+
+function createProductCard(product) {
+  const card = document.createElement("article");
+  card.className = "product-card";
+
+  const imageWrap = document.createElement("div");
+  imageWrap.className = "product-image";
+
+  const badge = document.createElement("span");
+  badge.className = "availability-badge";
+  badge.textContent = product.available ? "Ask about availability" : "Currently unavailable";
+  imageWrap.appendChild(badge);
+
+  const image = document.createElement("img");
+  image.src = product.image;
+  image.alt = `${product.name} — Khazana-e-Baltistan`;
+  image.loading = "lazy";
+  image.decoding = "async";
+
+  image.addEventListener("error", () => {
+    image.remove();
+    const fallback = document.createElement("div");
+    fallback.className = "image-fallback";
+    fallback.textContent = "🌰";
+    fallback.setAttribute("aria-label", `${product.name} image is not available`);
+    imageWrap.appendChild(fallback);
+  }, { once: true });
+
+  imageWrap.appendChild(image);
+
+  const info = document.createElement("div");
+  info.className = "product-info";
+
+  const category = document.createElement("span");
+  category.className = "category-label";
+  category.textContent = product.category;
+
+  const title = document.createElement("h3");
+  title.textContent = product.name;
+
+  const description = document.createElement("p");
+  description.className = "product-description";
+  description.textContent = product.description;
+
+  const price = document.createElement("p");
+  price.className = "product-price";
+  price.textContent = "Price confirmed on enquiry";
+
+  const order = document.createElement("div");
+  order.className = "product-order";
+
+  const label = document.createElement("label");
+  label.htmlFor = `quantity-${product.id}`;
+  label.textContent = "Your required quantity (KG)";
+
+  const quantity = document.createElement("input");
+  quantity.type = "number";
+  quantity.className = "quantity-input";
+  quantity.id = `quantity-${product.id}`;
+  quantity.min = "0.01";
+  quantity.step = "0.01";
+  quantity.inputMode = "decimal";
+  quantity.placeholder = "e.g. 1.5";
+  quantity.value = "1";
+  quantity.disabled = !product.available;
+  quantity.setAttribute("aria-label", `Quantity in kilograms for ${product.name}`);
+
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "order-button";
+  button.dataset.productId = String(product.id);
+  button.disabled = !product.available;
+  button.textContent = product.available ? "Enquire on WhatsApp →" : "Currently unavailable";
+
+  order.append(label, quantity, button);
+  info.append(category, title, description, price, order);
+  card.append(imageWrap, info);
+
+  return card;
+}
 
 function displayProducts(productList) {
-    productGrid.innerHTML = "";
+  productGrid.replaceChildren();
 
-    productCount.textContent =
-        `${productList.length} product${productList.length === 1 ? "" : "s"}`;
+  productCount.textContent =
+    `${productList.length} ${productList.length === 1 ? "product" : "products"}`;
 
-    noProducts.hidden = productList.length > 0;
+  noProducts.hidden = productList.length !== 0;
 
-    productList.forEach(product => {
-        const card = document.createElement("article");
-
-        card.className = "product-card";
-
-        const availability = product.available
-            ? '<span class="availability-badge">Available — confirm stock</span>'
-            : '<span class="availability-badge unavailable">Not available to order</span>';
-
-        card.innerHTML = `
-            <div class="product-image">
-                ${availability}
-
-                <img
-                    src="${product.image}"
-                    alt="${product.name}"
-                    loading="lazy"
-                >
-            </div>
-
-            <div class="product-info">
-
-                <span class="category-label">
-                    ${product.category}
-                </span>
-
-                <h3>${product.name}</h3>
-
-                <p class="product-description">
-                    ${product.description}
-                </p>
-
-                <div class="product-price">
-                    Price confirmed before delivery
-                </div>
-
-                <div class="product-order">
-
-                    <label for="quantity-${product.id}">
-                        Customize your order (KG)
-                    </label>
-
-                    <input
-                        type="number"
-                        class="quantity-select"
-                        id="quantity-${product.id}"
-                        aria-label="Enter quantity in kilograms for ${product.name}"
-                        placeholder="Enter quantity in KG"
-                        min="0.01"
-                        step="any"
-                        value="1"
-                        ${product.available ? "" : "disabled"}
-                    >
-
-                    <button
-                        type="button"
-                        class="order-button"
-                        data-product-id="${product.id}"
-                        ${product.available ? "" : "disabled"}
-                    >
-                        ${product.available
-                            ? "Enquire on WhatsApp →"
-                            : "Currently unavailable"}
-                    </button>
-
-                </div>
-            </div>
-        `;
-
-        // Image fallback if the image cannot load
-        const image = card.querySelector("img");
-
-        image.addEventListener("error", () => {
-            image.alt = `${product.name} image unavailable`;
-            image.style.display = "none";
-
-            const fallback = document.createElement("div");
-
-            fallback.className = "image-fallback";
-            fallback.textContent = "🌰";
-            fallback.style.cssText =
-                "height:100%;display:grid;place-items:center;font-size:64px;";
-
-            card.querySelector(".product-image").appendChild(fallback);
-        });
-
-        productGrid.appendChild(card);
-    });
+  const cards = productList.map(createProductCard);
+  productGrid.append(...cards);
 }
 
-/* =========================================
-   SEARCH AND FILTER PRODUCTS
-========================================= */
+/* ==========================================
+   SEARCH AND FILTER
+========================================== */
 
 function filterAndDisplayProducts() {
-    const term = searchInput.value.trim().toLowerCase();
+  const term = searchInput.value.trim().toLocaleLowerCase();
 
-    const filtered = products.filter(product => {
-        const matchesCategory =
-            activeCategory === "All" ||
-            product.category === activeCategory;
+  const filteredProducts = products.filter(product => {
+    const matchesCategory =
+      activeCategory === "All" || product.category === activeCategory;
 
-        const searchable =
-            `${product.name} ${product.category} ${product.description}`.toLowerCase();
+    const searchableText =
+      `${product.name} ${product.category} ${product.description}`.toLocaleLowerCase();
 
-        return matchesCategory && searchable.includes(term);
-    });
+    return matchesCategory && searchableText.includes(term);
+  });
 
-    displayProducts(filtered);
+  displayProducts(filteredProducts);
 }
 
 searchInput.addEventListener("input", filterAndDisplayProducts);
 
-/* =========================================
-   CUSTOM QUANTITY ORDER SYSTEM
-========================================= */
+/* ==========================================
+   CUSTOM KG ORDERING
+========================================== */
 
 productGrid.addEventListener("click", event => {
-    const button = event.target.closest(".order-button");
+  const button = event.target.closest(".order-button");
+  if (!button || button.disabled) return;
 
-    if (!button || button.disabled) return;
+  const productId = Number(button.dataset.productId);
+  const product = products.find(item => item.id === productId);
+  if (!product || !product.available) return;
 
-    const productId = Number(button.dataset.productId);
+  const card = button.closest(".product-card");
+  const quantityInput = card.querySelector(".quantity-input");
+  const rawQuantity = quantityInput.value.trim();
+  const quantity = Number(rawQuantity);
 
-    const product = products.find(item => item.id === productId);
+  if (!rawQuantity || !Number.isFinite(quantity) || quantity <= 0) {
+    alert("Please enter a valid quantity greater than 0 KG.");
+    quantityInput.focus();
+    return;
+  }
 
-    if (!product || !product.available) return;
+  const formattedQuantity = Number(quantity.toFixed(3)).toString();
 
-    // Get the custom quantity entered by the customer
-    const quantityInput = button
-        .closest(".product-card")
-        .querySelector(".quantity-select");
+  const message = [
+    `Assalam-o-Alaikum ${BUSINESS.name},`,
+    "",
+    "I would like to enquire about this product:",
+    "",
+    `Product: ${product.name}`,
+    `Category: ${product.category}`,
+    `Requested quantity: ${formattedQuantity} KG`,
+    "",
+    "Please confirm current availability, price, delivery charges and estimated delivery time.",
+    "I will confirm the order after receiving the details."
+  ].join("\n");
 
-    const quantity = Number(quantityInput.value);
-
-    // Validate quantity
-    if (
-        quantityInput.value.trim() === "" ||
-        !Number.isFinite(quantity) ||
-        quantity <= 0
-    ) {
-        alert("Please enter a valid quantity in kilograms.");
-
-        quantityInput.focus();
-        return;
-    }
-
-    // Format quantity without unnecessary trailing zeros
-    const formattedQuantity = Number(quantity.toFixed(3));
-
-    // Prepare WhatsApp message
-    const message = [
-        `Assalam-o-Alaikum ${BUSINESS.name},`,
-        "",
-        "I would like to enquire about placing an order.",
-        "",
-        `Product: ${product.name}`,
-        `Category: ${product.category}`,
-        `Requested quantity: ${formattedQuantity} KG`,
-        "",
-        "Please confirm current availability, final price, delivery charges and expected delivery time.",
-        "I will confirm the order after receiving the total amount."
-    ].join("\n");
-
-    openWhatsApp(message);
+  openWhatsApp(message);
 });
 
-/* =========================================
-   CONTACT BUTTONS
-========================================= */
+/* ==========================================
+   CONTACT LINKS
+========================================== */
 
 function setupContactButtons() {
-    const message =
-        `Assalam-o-Alaikum! I would like to enquire about the products at ${BUSINESS.name}.`;
+  const enquiryMessage =
+    `Assalam-o-Alaikum! I would like to enquire about products at ${BUSINESS.name}.`;
 
-    const whatsappURL =
-        `https://wa.me/${BUSINESS.whatsappNumber}?text=${encodeURIComponent(message)}`;
+  const whatsappUrl = isValidWhatsAppNumber(BUSINESS.whatsappNumber)
+    ? `https://wa.me/${BUSINESS.whatsappNumber}?text=${encodeURIComponent(enquiryMessage)}`
+    : "#";
 
-    [
-        document.getElementById("contactWhatsapp"),
-        document.getElementById("floatingWhatsapp")
-    ].forEach(link => {
-        if (validWhatsAppNumber(BUSINESS.whatsappNumber)) {
-            link.href = whatsappURL;
-            link.target = "_blank";
-            link.rel = "noopener noreferrer";
-        } else {
-            link.href = "#";
+  [document.getElementById("contactWhatsapp"), document.getElementById("floatingWhatsapp")]
+    .forEach(link => {
+      if (!link) return;
+      link.href = whatsappUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
 
-            link.addEventListener("click", event => {
-                event.preventDefault();
-                openWhatsApp(message);
-            });
-        }
+      if (whatsappUrl === "#") {
+        link.addEventListener("click", event => {
+          event.preventDefault();
+          openWhatsApp(enquiryMessage);
+        });
+      }
     });
 
-    const phone = BUSINESS.phoneNumber.replace(/[^\d+]/g, "");
+  const phoneLink = document.getElementById("contactPhone");
+  const cleanPhone = BUSINESS.phoneNumber.replace(/[^\d+]/g, "");
 
-    const phoneLink = document.getElementById("contactPhone");
+  if (/^\+?\d{10,15}$/.test(cleanPhone)) {
+    phoneLink.href = `tel:${cleanPhone}`;
+  } else {
+    phoneLink.href = "#";
+    phoneLink.addEventListener("click", event => {
+      event.preventDefault();
+      alert("Please check the phone number in the BUSINESS settings at the top of script.js.");
+    });
+  }
 
-    if (/^\+?\d{10,15}$/.test(phone)) {
-        phoneLink.href = `tel:${phone}`;
-    } else {
-        phoneLink.href = "#";
-
-        phoneLink.addEventListener("click", event => {
-            event.preventDefault();
-            alert("Please check the phone number in script.js.");
-        });
-    }
-
-    document.getElementById("businessLocation").textContent =
-        `📍 ${BUSINESS.location}`;
+  document.getElementById("businessLocation").textContent = BUSINESS.location;
 }
 
-/* =========================================
+/* ==========================================
    MOBILE NAVIGATION
-========================================= */
+========================================== */
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
 menuToggle.addEventListener("click", () => {
-    const open = navLinks.classList.toggle("active");
-
-    menuToggle.setAttribute("aria-expanded", String(open));
-    menuToggle.textContent = open ? "✕" : "☰";
+  const isOpen = navLinks.classList.toggle("active");
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+  menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
 });
 
-document.querySelectorAll(".nav-links a").forEach(link => {
-    link.addEventListener("click", () => {
-        navLinks.classList.remove("active");
-
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.textContent = "☰";
-    });
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation menu");
+  });
 });
 
-/* =========================================
-   INITIALIZE WEBSITE
-========================================= */
+/* ==========================================
+   INITIALISE
+========================================== */
 
-document.getElementById("currentYear").textContent =
-    new Date().getFullYear();
+document.getElementById("currentYear").textContent = new Date().getFullYear();
 
 renderCategoryFilters();
 filterAndDisplayProducts();
 setupContactButtons();
 
-console.log(`${BUSINESS.name} website loaded.`);
+console.info(`${BUSINESS.name} website is ready.`);

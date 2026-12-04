@@ -2,94 +2,225 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Browse the dry fruits available from Khazana-e-Baltistan. Contact us to confirm availability, price and delivery.">
-  <meta name="theme-color" content="#244b36">
-  <title>Khazana-e-Baltistan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore almonds, walnuts, dried apricots, mulberries, honey and other dry fruits at Khazana-e-Baltistan. Contact us to confirm availability, prices and delivery across Pakistan.">
+  <meta name="theme-color" content="#173d2b">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Khazana-e-Baltistan | Dry Fruits & Nuts">
+  <meta property="og:description" content="Discover a selection of dry fruits and nuts from Khazana-e-Baltistan. Enquire directly about products, quantities and delivery.">
+  <meta property="og:image" content="images/skardu-valley.jpg">
+  <title>Khazana-e-Baltistan | Premium Dry Fruits, Almonds & Walnuts</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Khazana-e-Baltistan",
+    "alternateName": "خزانۂ بلتستان",
+    "description": "A selection of dry fruits, nuts, almonds, walnuts, dried apricots, mulberries and honey. Contact the store to confirm current availability, prices and delivery.",
+    "telephone": "+923432937838",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Rawalpindi",
+      "addressCountry": "PK"
+    },
+    "areaServed": "Pakistan"
+  }
+  </script>
 </head>
 <body>
-<header class="header">
-  <nav class="navbar container" aria-label="Main navigation">
-    <a href="#home" class="logo"><span class="logo-icon">🌰</span><span>Khazana-e-<span class="logo-highlight">Baltistan</span><small class="urdu-brand">خزانۂ بلتستان</small></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#home">Home</a></li><li><a href="#products">Products</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
-    </ul>
-    <a href="#products" class="nav-button">Explore Products</a>
-  </nav>
-</header>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<main>
-  <section class="hero" id="home">
-    <div class="container hero-content">
-      <div class="hero-text">
-        <span class="eyebrow">A TASTE OF NATURAL GOODNESS</span>
-        <h1>Discover the goodness of <span>dry fruits.</span></h1>
-        <p>Explore the products currently available from Khazana-e-Baltistan. Choose what you like and contact us to confirm quantity, price and delivery.</p>
-        <div class="hero-buttons"><a href="#products" class="primary-button">Explore Products →</a><a href="#contact" class="secondary-button">Contact Us</a></div>
-        <div class="hero-features"><span>✓ Product availability confirmed</span><span>✓ Direct WhatsApp ordering</span><span>✓ Pay on delivery by arrangement</span></div>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Khazana-e-Baltistan home">
+        <span class="brand-mark" aria-hidden="true">🌰</span>
+        <span class="brand-copy">
+          <span class="brand-name">Khazana-e-<b>Baltistan</b></span>
+          <span class="brand-urdu" lang="ur" dir="rtl">خزانۂ بلتستان</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button"
+        aria-label="Open navigation menu" aria-controls="navLinks" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Our Products</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#ordering">How to Order</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="nav-cta" href="#products">Explore collection <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-shape hero-shape-one"></div>
+      <div class="hero-shape hero-shape-two"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-line"></span> A TASTE OF BALTISTAN</span>
+          <h1>Nature’s goodness,<br><em>carefully brought</em><br>to your table.</h1>
+          <p class="hero-description">
+            Discover a thoughtful selection of almonds, walnuts and traditional dry fruits.
+            Explore our collection and speak with us directly to confirm your order.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#products">Explore products <span aria-hidden="true">→</span></a>
+            <a class="button button-outline" href="#contact">Talk to us</a>
+          </div>
+          <div class="hero-points">
+            <span><i aria-hidden="true">✓</i> Custom quantities in KG</span>
+            <span><i aria-hidden="true">✓</i> Direct WhatsApp enquiries</span>
+            <span><i aria-hidden="true">✓</i> Price confirmed before ordering</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img class="hero-landscape" src="images/skardu-valley.jpg"
+            alt="Mountain landscape of Skardu in Gilgit-Baltistan, Pakistan"
+            fetchpriority="high" width="1200" height="900">
+          <div class="hero-image-shade"></div>
+          <div class="origin-stamp" aria-label="Inspired by Gilgit-Baltistan">
+            <span>INSPIRED BY</span>
+            <strong>Skardu</strong>
+            <small>Gilgit-Baltistan</small>
+          </div>
+          <div class="hero-caption">
+            <span class="caption-leaf" aria-hidden="true">✳</span>
+            <span><b>Rooted in the north</b><small>A collection inspired by our region</small></span>
+          </div>
+          <span class="visual-index">01 <i></i> BALTISTAN</span>
+        </div>
       </div>
-      <div class="hero-image">
-        <img src="images/mamra-almonds.svg" alt="Almond product illustration">
-        <div class="floating-card"><span>🌿</span><div><strong>Khazana-e-Baltistan</strong><small>Browse our available collection</small></div></div>
+      <div class="hero-bottom container">
+        <span>KHazana-e-Baltistan <b>·</b> خزانۂ بلتستان</span>
+        <span>GOODNESS WORTH SHARING</span>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="products-section section-padding" id="products">
-    <div class="container">
-      <div class="section-heading"><span class="eyebrow">OUR COLLECTION</span><h2>Explore Our Products</h2><p>Product availability can change. Contact us to confirm your order and the final price.</p></div>
-      <div class="product-toolbar"><label class="search-box"><span>🔍</span><input type="search" id="searchInput" placeholder="Search products..." aria-label="Search products"></label><span class="product-count" id="productCount" aria-live="polite"></span></div>
-      <div class="category-filters" id="categoryFilters" aria-label="Filter by product category"></div>
-      <div class="product-grid" id="productGrid"></div>
-      <p class="no-products" id="noProducts" hidden>No products found. Try another search or category.</p>
-    </div>
-  </section>
-
-  <section class="about-section section-padding" id="about">
-    <div class="container about-content">
-      <div class="about-icon">🌰</div>
-      <div class="about-text"><span class="eyebrow">ABOUT US</span><h2>Simple, direct and convenient</h2><p>Khazana-e-Baltistan presents a selection of dry fruits and nuts. Browse the catalogue and message us directly about the items you would like.</p><p>We will confirm current availability, quantity, final product price and delivery charges with you before you place the order.</p></div>
-    </div>
-  </section>
-
-  <section class="ordering-section section-padding">
-    <div class="container">
-      <div class="section-heading"><span class="eyebrow">EASY ORDERING</span><h2>How to Order</h2><p>A simple way to enquire about the products you want.</p></div>
-      <div class="steps-grid">
-        <article class="step-card"><span class="step-number">01</span><div class="step-icon">🛍️</div><h3>Choose Products</h3><p>Browse the catalogue and select a product and quantity.</p></article>
-        <article class="step-card"><span class="step-number">02</span><div class="step-icon">💬</div><h3>Send an Enquiry</h3><p>Send your selection to us through WhatsApp.</p></article>
-        <article class="step-card"><span class="step-number">03</span><div class="step-icon">🤝</div><h3>Confirm the Price</h3><p>We confirm availability, final price and delivery charges before dispatch.</p></article>
-        <article class="step-card"><span class="step-number">04</span><div class="step-icon">🚚</div><h3>Arrange Delivery</h3><p>Agree on delivery details and payment method with us.</p></article>
+    <section class="trust-strip" aria-label="Our service approach">
+      <div class="container trust-grid">
+        <div><span class="trust-icon">✳</span><span><b>Thoughtful selection</b><small>A varied dry-fruit collection</small></span></div>
+        <div><span class="trust-icon">⚖</span><span><b>Flexible quantities</b><small>Tell us how many KG you need</small></span></div>
+        <div><span class="trust-icon">☏</span><span><b>Direct communication</b><small>Speak with us before ordering</small></span></div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="contact-section section-padding" id="contact">
-    <div class="container contact-content">
-      <div><span class="eyebrow">GET IN TOUCH</span><h2>Interested in an item?</h2><p>Message us to check availability, ask questions and confirm the final price and delivery arrangements.</p></div>
-      <div class="contact-details">
-        <a href="#" id="contactWhatsapp" class="contact-button whatsapp-button">💬 Message on WhatsApp</a>
-        <a href="#" id="contactPhone" class="contact-button phone-button">📞 Call Us</a>
-        <p class="contact-location" id="businessLocation">📍 Rawalpindi, Pakistan</p>
+    <section class="products-section section-padding" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow"><span class="eyebrow-line"></span> THE COLLECTION</span>
+            <h2>Good things, <em>naturally.</em></h2>
+          </div>
+          <p>Browse our current catalogue. Product availability and prices can change, so please contact us for confirmation before placing an order.</p>
+        </div>
+
+        <div class="catalogue-tools">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input type="search" id="searchInput" placeholder="Search almonds, walnuts, honey..." aria-label="Search products">
+          </label>
+          <span class="product-count" id="productCount" aria-live="polite"></span>
+        </div>
+        <div class="category-filters" id="categoryFilters" aria-label="Filter products by category"></div>
+        <div class="product-grid" id="productGrid"></div>
+        <p class="no-products" id="noProducts" hidden>No products match your search. Try another product name or category.</p>
+        <p class="catalogue-note"><span aria-hidden="true">ⓘ</span> Prices are shared directly after availability and quantity are confirmed.</p>
       </div>
-    </div>
-  </section>
-</main>
+    </section>
 
-<footer class="footer">
-  <div class="container footer-content">
-    <a href="#home" class="logo footer-logo">🌰 Khazana-e-Baltistan</a>
-    <p>خزانۂ بلتستان</p>
-    <p>Browse our collection and contact us to confirm your order.</p>
-    <p class="copyright">© <span id="currentYear"></span> Khazana-e-Baltistan. All rights reserved.</p>
-  </div>
-</footer>
-<a href="#" class="floating-whatsapp" id="floatingWhatsapp" aria-label="Message us on WhatsApp">💬</a>
-<script src="script.js"></script>
+    <section class="region-section section-padding" id="story">
+      <div class="container region-layout">
+        <div class="region-photo">
+          <img src="images/skardu-valley.jpg" alt="Scenic mountain valley in Skardu, Gilgit-Baltistan" loading="lazy" width="900" height="1100">
+          <span class="photo-label">GILGIT-BALTISTAN · PAKISTAN</span>
+        </div>
+        <div class="region-copy">
+          <span class="eyebrow"><span class="eyebrow-line"></span> OUR CONNECTION</span>
+          <h2>A name inspired<br>by <em>Baltistan.</em></h2>
+          <p>Khazana-e-Baltistan brings together a selection of dry fruits and nuts for people who appreciate simple, familiar food choices.</p>
+          <p>Our name reflects our connection to the landscapes and heritage of Gilgit-Baltistan. We aim to make browsing and enquiring straightforward: choose an item, tell us the quantity you need, and contact us to confirm the details.</p>
+          <a class="text-link" href="#products">Discover the collection <span aria-hidden="true">→</span></a>
+          <div class="urdu-quote" lang="ur" dir="rtl">ذائقہ، روایت اور خلوص</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ordering-section section-padding" id="ordering">
+      <div class="container">
+        <div class="section-heading centered-heading">
+          <span class="eyebrow"><span class="eyebrow-line"></span> SIMPLE & DIRECT</span>
+          <h2>Ordering made <em>easy.</em></h2>
+          <p>Enquire in a few simple steps. We will confirm the details with you before your order is finalised.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card"><span class="step-number">01</span><span class="step-icon">⌕</span><h3>Explore</h3><p>Browse the catalogue and find the products you want.</p></article>
+          <article class="step-card"><span class="step-number">02</span><span class="step-icon">⚖</span><h3>Choose quantity</h3><p>Enter your preferred quantity in kilograms.</p></article>
+          <article class="step-card"><span class="step-number">03</span><span class="step-icon">☏</span><h3>Send an enquiry</h3><p>Share your selection with us through WhatsApp.</p></article>
+          <article class="step-card"><span class="step-number">04</span><span class="step-icon">✓</span><h3>Confirm details</h3><p>We discuss availability, price and delivery before confirmation.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section section-padding">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="eyebrow"><span class="eyebrow-line"></span> NEED TO KNOW</span>
+          <h2>A few helpful<br><em>answers.</em></h2>
+          <p>Have another question? Send us a message and we will be happy to help.</p>
+          <a class="text-link" href="#contact">Ask us directly <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="faq-list">
+          <details><summary>How do I check the price of a product?<span>+</span></summary><p>Select the product and send us an enquiry. We will confirm its current price and availability.</p></details>
+          <details><summary>Can I request a custom quantity?<span>+</span></summary><p>Yes. Enter the quantity you want in kilograms in the product card and send your enquiry through WhatsApp.</p></details>
+          <details><summary>Are delivery charges included?<span>+</span></summary><p>Delivery arrangements and any applicable charges are discussed and confirmed with you before the order is finalised.</p></details>
+          <details><summary>How do I place an order?<span>+</span></summary><p>Send us your selected product and quantity through WhatsApp. We will confirm the details with you before proceeding.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-padding" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> LET’S TALK</span>
+          <h2>Found something<br><em>you love?</em></h2>
+          <p>We are just a message away. Ask about products, quantities, availability and delivery arrangements.</p>
+        </div>
+        <div class="contact-panel">
+          <a href="#" id="contactWhatsapp" class="contact-action whatsapp-action"><span>◉</span><span><b>Message on WhatsApp</b><small>Send us your enquiry</small></span><i>↗</i></a>
+          <a href="#" id="contactPhone" class="contact-action phone-action"><span>☎</span><span><b>Call us</b><small>Speak with our team</small></span><i>↗</i></a>
+          <div class="contact-address"><span>⌖</span><span><b>Based in</b><small id="businessLocation">Rawalpindi, Pakistan</small></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">🌰</span>
+        <span class="brand-copy"><span class="brand-name">Khazana-e-<b>Baltistan</b></span><span class="brand-urdu" lang="ur" dir="rtl">خزانۂ بلتستان</span></span>
+      </a>
+      <p>A selection of dry fruits and nuts, inspired by the north.</p>
+      <a class="footer-top" href="#home">Back to top ↑</a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear"></span> Khazana-e-Baltistan. All rights reserved.</span>
+      <span>Made with care in Pakistan</span>
+    </div>
+  </footer>
+
+  <a href="#" class="floating-whatsapp" id="floatingWhatsapp" aria-label="Message Khazana-e-Baltistan on WhatsApp">◉</a>
+  <script src="script.js" defer></script>
 </body>
 </html>
